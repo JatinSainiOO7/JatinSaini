@@ -1,0 +1,1 @@
+import{at as KD,b as v,m as k,u as f}from"./main-VXY6UN2N.js";var p=class r{transform(e){return f(v(e))}static ɵfac=function(t){return new(t||r)};static ɵpipe=KD({name:`duration`,type:r,pure:!0})};var m=class r{transform(e){return k(e)}static ɵfac=function(t){return new(t||r)};static ɵpipe=KD({name:`period`,type:r,pure:!0})};export{p as n,m as t};
